@@ -427,7 +427,7 @@ ${splitSection([
   split('How we work', `
     <p>Personal, fast and hands-on. You get one point of contact with direct lines to owners and developers, honest advice that includes “don’t take this building”, and a process that runs from first brief to final handover. When a request falls outside our scope, we bring in a trusted partner rather than pretend.</p>`),
   split('Where we are', `
-    <p>Head office: Speerstraat 7-2, Amsterdam, 1076XM, The Netherlands — working nationwide, from the Rotterdam port corridor to Venlo and everything between.</p>
+    <p>Based in Amsterdam — working nationwide, from the Rotterdam port corridor to Venlo and everything between.</p>
     <div class="btn-row">${btn('Meet Us', '/contact')}</div>`)
 ])}
 ${outro('The Dutch market, with someone on your side. <span class="em">Let’s talk about what you’re planning.</span>')}`
@@ -444,10 +444,6 @@ ${hero('Contact', 'Tell us what your operation needs — <span class="em">we res
   <div class="container_container__v5gtR">
     <div class="contact-grid">
       <div>
-        <div class="contact-block">
-          <div class="contact-label">Head Office</div>
-          <div class="contact-value"><a href="https://maps.google.com/?q=Speerstraat+7-2,+Amsterdam" target="_blank" rel="noopener noreferrer">Speerstraat 7-2<br />Amsterdam, 1076XM<br />The Netherlands</a></div>
-        </div>
         <div class="contact-block">
           <div class="contact-label">Email</div>
           <div class="contact-value"><a href="mailto:tex@staalre.com">tex@staalre.com</a></div>
@@ -563,7 +559,7 @@ pages.push({
   desc: 'Terms and conditions for the use of staalre.com and the services of Staal Real Estate, Amsterdam.',
   content: `${legalIntro('Terms &amp;<br />Conditions')}
 <h2>1. Who we are</h2>
-<p>Staal Real Estate (“Staal”, “we”, “us”) is a real estate advisory firm with its head office at Speerstraat 7-2, Amsterdam, 1076XM, The Netherlands. You can reach us at <a href="mailto:tex@staalre.com">tex@staalre.com</a> or +31 6 59 12 91 27.</p>
+<p>Staal Real Estate (“Staal”, “we”, “us”) is a real estate advisory firm based in Amsterdam, the Netherlands. You can reach us at <a href="mailto:tex@staalre.com">tex@staalre.com</a> or +31 6 59 12 91 27.</p>
 <h2>2. Scope of these terms</h2>
 <p>These terms govern your use of this website and apply to our advisory services unless a written engagement agreement states otherwise. By using this website you accept these terms. If you do not agree with them, please do not use the site.</p>
 <h2>3. Services and engagements</h2>
@@ -588,7 +584,7 @@ pages.push({
   title: 'Privacy Policy',
   desc: 'How Staal Real Estate handles personal data under the GDPR: what we collect, why, how long we keep it, and your rights.',
   content: `${legalIntro('Privacy<br />Policy')}
-<p>Staal Real Estate, Speerstraat 7-2, Amsterdam, 1076XM, The Netherlands, is the controller for personal data processed via this website. Contact: <a href="mailto:tex@staalre.com">tex@staalre.com</a>.</p>
+<p>Staal Real Estate, Amsterdam, the Netherlands, is the controller for personal data processed via this website. Contact: <a href="mailto:tex@staalre.com">tex@staalre.com</a>.</p>
 <h2>1. What we collect, and why</h2>
 <ul>
 <li><strong>Contact form.</strong> Name, company, email, phone and your message. Used solely to answer your request and conduct any follow-up you ask for. Legal basis: pre-contractual steps at your request (art. 6(1)(b) GDPR).</li>
@@ -639,7 +635,7 @@ pages.push({
 <h2>3. Third-party links</h2>
 <p>Links to third-party websites are provided for convenience. We do not control and are not responsible for their content.</p>
 <h2>4. Contact</h2>
-<p>Questions about this disclaimer: <a href="mailto:tex@staalre.com">tex@staalre.com</a> · Staal Real Estate, Speerstraat 7-2, Amsterdam, 1076XM, The Netherlands.</p>
+<p>Questions about this disclaimer: <a href="mailto:tex@staalre.com">tex@staalre.com</a> · Staal Real Estate, Amsterdam, the Netherlands.</p>
 ${legalOutro}`
 });
 

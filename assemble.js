@@ -216,9 +216,9 @@ body = body.replaceAll('FIND', 'STAAL');
 body = body.replaceAll('hello@findrealestate.com', 'tex@staalre.com');
 body = body.replaceAll('+1 212 994 9965', '+31 6 59 12 91 27');
 body = body.replaceAll('tel:+12129949965', 'tel:+31659129127');
-body = body.replace('5 West 37th Street, 12th Floor,', 'Speerstraat 7-2,');
-body = body.replace('New York, NY 10018', 'Amsterdam, 1076XM, The Netherlands');
-body = body.replace(/href="geo:[^"]*"/, 'href="https://maps.google.com/?q=Speerstraat+7-2,+Amsterdam"');
+body = body.replace('5 West 37th Street, 12th Floor,', '');
+body = body.replace('New York, NY 10018', 'Amsterdam, the Netherlands');
+body = body.replace(/href="geo:[^"]*"/, 'href="https://maps.google.com/?q=Amsterdam"');
 
 /* ---- external FIND links ---- */
 body = body.replaceAll('https://app.findrealestate.com/authentication/sign-in', '/contact');
@@ -367,7 +367,7 @@ const head = `<!DOCTYPE html>
     <link rel="stylesheet" href="css/17424100e880a33c.css" data-precedence="next" />
     <link rel="stylesheet" href="css/staal.css" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@graph":[{"@type":["RealEstateAgent","Organization"],"@id":"${SITE_URL}#organization","name":"Staal Real Estate","description":"${DESC}","url":"${SITE_URL}","logo":{"@type":"ImageObject","url":"${SITE_URL}images/og-image.jpg","width":1200,"height":630},"image":"${SITE_URL}images/og-image.jpg","email":"tex@staalre.com","telephone":"+31659129127","areaServed":{"@type":"Country","name":"Netherlands"},"address":{"@type":"PostalAddress","streetAddress":"Speerstraat 7-2","addressLocality":"Amsterdam","postalCode":"1076XM","addressCountry":"NL"},"founder":{"@id":"${SITE_URL}#tex"},"sameAs":["https://www.linkedin.com/in/texstaal"],"knowsAbout":["Warehouse real estate","Tenant representation","Occupier advisory","Logistics property","Industrial real estate"]},{"@type":"WebSite","@id":"${SITE_URL}#website","url":"${SITE_URL}","name":"Staal Real Estate","publisher":{"@id":"${SITE_URL}#organization"},"inLanguage":"en"},{"@type":"Person","@id":"${SITE_URL}#tex","name":"Tex Staal","jobTitle":"Founder & Advisor","worksFor":{"@id":"${SITE_URL}#organization"},"url":"${SITE_URL}about","sameAs":["https://www.linkedin.com/in/texstaal"]}]}
+    {"@context":"https://schema.org","@graph":[{"@type":["RealEstateAgent","Organization"],"@id":"${SITE_URL}#organization","name":"Staal Real Estate","description":"${DESC}","url":"${SITE_URL}","logo":{"@type":"ImageObject","url":"${SITE_URL}images/og-image.jpg","width":1200,"height":630},"image":"${SITE_URL}images/og-image.jpg","email":"tex@staalre.com","telephone":"+31659129127","areaServed":{"@type":"Country","name":"Netherlands"},"address":{"@type":"PostalAddress","addressLocality":"Amsterdam","addressCountry":"NL"},"founder":{"@id":"${SITE_URL}#tex"},"sameAs":["https://www.linkedin.com/in/texstaal"],"knowsAbout":["Warehouse real estate","Tenant representation","Occupier advisory","Logistics property","Industrial real estate"]},{"@type":"WebSite","@id":"${SITE_URL}#website","url":"${SITE_URL}","name":"Staal Real Estate","publisher":{"@id":"${SITE_URL}#organization"},"inLanguage":"en"},{"@type":"Person","@id":"${SITE_URL}#tex","name":"Tex Staal","jobTitle":"Founder & Advisor","worksFor":{"@id":"${SITE_URL}#organization"},"url":"${SITE_URL}about","sameAs":["https://www.linkedin.com/in/texstaal"]}]}
     </script>
     <!-- Vercel Web Analytics (cookieless; enable Analytics on the Vercel project) -->
     <script defer src="/_vercel/insights/script.js"></script>
